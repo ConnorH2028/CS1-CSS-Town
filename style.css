@@ -1,1 +1,23 @@
+body {
+    background: url(grass-3937-in-architextures.jpg);
+    background-size: 70%;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
 
+#sky {
+    background:linear-gradient(Deepskyblue,Lightskyblue,Aliceblue);
+    height: 60%;
+    width: 100%;
+    position: absolute;
+    z-index: 0; /* send sky to back */
+}
+
+#sun-symbol {
+    font-size: 95px;
+    position: absolute;
+    top: 15px;
+    left: 100px;
+}
