@@ -21,3 +21,27 @@ body {
     top: 15px;
     left: 100px;
 }
+
+#building-1 {
+    background: rgb(155, 107, 75);
+    height: 160px;
+    width: 350px;
+    position: absolute;
+    top: 350px;
+    left: 290px;
+}
+
+#roof-1 {
+    border-bottom: 17px solid black;
+    border-left: 17px solid transparent;
+    border-right: 17px solid transparent;
+    position: relative;
+    bottom: 17px;
+}
+
+#tree-symbol {
+    font-size: 120px;
+    position: absolute;
+    top: 430px;
+    left: 100px;
+}
