@@ -24,12 +24,13 @@ body {
 
 #building-1 {
     background: rgb(155, 107, 75);
-    height: 160px;
-    width: 350px;
+    height: 200px;
+    width: 450px;
     position: absolute;
     top: 350px;
-    left: 290px;
+    left: 200px;
 }
+
 
 #roof-1 {
     border-bottom: 17px solid black;
@@ -40,8 +41,23 @@ body {
 }
 
 #tree-symbol {
-    font-size: 120px;
+    font-size: 180px;
     position: absolute;
     top: 430px;
-    left: 100px;
+    left: 15px;
+}
+
+#door {
+    width: 50px;
+    position: absolute;
+    top: 440px;
+    left: 400px;
+
+}
+
+#tree-2{
+width: 230px; 
+position: absolute;
+top: 400px;
+left: 10px;
 }
